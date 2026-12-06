@@ -1,0 +1,7 @@
+/* Scoped strictly to the own-tank tab, leaving visits and shared world intact. */
+.pixel-world.aquarium.arduino-water{height:auto;aspect-ratio:4/3;background:#082031}
+.arduino-water .tank-world{position:absolute;inset:0;background:transparent}
+.arduino-water-canvas{display:block;position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.arduino-water .tank-stone-widget{bottom:2%;right:14%;width:19%;max-width:78px}
+.arduino-water .tank-stone-widget .stone-trigger{width:100%;height:auto;aspect-ratio:78/63}
+.arduino-water .tank-stone-widget .stone-dialogue{color:#354e53}
